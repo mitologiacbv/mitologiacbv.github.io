@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 24 24"
+   height="24px"
+   width="24px"
+   fill="#e3e3e3"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="open_eye.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="fill_between_many"
+       method="originald"
+       linkedpaths="#path2,0,1|"
+       id="path-effect5" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="true"
+     inkscape:zoom="23.747003"
+     inkscape:cx="16.633678"
+     inkscape:cy="11.622519"
+     inkscape:window-width="960"
+     inkscape:window-height="1011"
+     inkscape:window-x="20"
+     inkscape:window-y="20"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg1">
+    <inkscape:grid
+       id="grid1"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="4"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <path
+     style="fill:#b63232;fill-opacity:1"
+     d="M 12,11.5 Z"
+     id="path3" />
+  <path
+     inkscape:original-d="M 0,0"
+     inkscape:path-effect="#path-effect5"
+     d="M 5.35,16.96 Q 2.35,14.93 1,11.5 2.35,8.07 5.35,6.04 8.35,4.01 12,4 q 3.65,-0.01 6.65,2.04 3,2.05 4.35,5.46 -1.35,3.42 -4.35,5.46 Q 15.65,19 12,19 8.35,19 5.35,16.96 Z"
+     id="path6"
+     style="fill:#f6f3e8;fill-opacity:1" />
+  <path
+     style="fill:#b63232;fill-opacity:1"
+     d="M 5.35,16.96 Q 2.35,14.93 1,11.5 2.35,8.07 5.35,6.04 8.35,4.01 12,4 q 3.65,-0.01 6.65,2.04 3,2.05 4.35,5.46 -1.35,3.42 -4.35,5.46 Q 15.65,19 12,19 8.35,19 5.35,16.96 Z M 17.19,15.51 Q 19.55,14.02 20.8,11.5 19.55,8.97 17.19,7.49 14.83,6.01 12,6 9.18,6 6.81,7.49 4.44,8.98 3.2,11.5 4.45,14.02 6.81,15.51 9.17,17 12,17 q 2.83,0 5.19,-1.49 z"
+     id="path2" />
+  <path
+     style="fill:#402412;fill-opacity:1"
+     d="M 15.19,14.69 C 16.063333,13.816667 16.5,12.753333 16.5,11.5 16.5,10.246667 16.063333,9.1833333 15.19,8.31 14.316667,7.4366667 13.253333,7 12,7 10.746667,7 9.6833333,7.4366667 8.81,8.31 7.9366667,9.1833333 7.5,10.246667 7.5,11.5 c 0,1.253333 0.4366667,2.316667 1.31,3.19 0.8733333,0.873333 1.936667,1.31 3.19,1.31 1.253333,0 2.316667,-0.436667 3.19,-1.31 z"
+     id="path1"
+     sodipodi:nodetypes="sssssssss" />
+  <path
+     style="fill:#f9f9f9;fill-opacity:1"
+     d="M 11.307692,7.9578164 C 9.8195691,8.1209987 9.0230615,9.1678826 8.9627792,10.362283 9.6616084,9.5919345 10.960083,9.3393167 11.25476,8.7986306 11.395867,8.5397215 11.742059,8.0360262 11.30769,7.9578164 Z"
+     id="path5"
+     sodipodi:nodetypes="ccscc" />
+</svg>
