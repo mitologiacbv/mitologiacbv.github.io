@@ -5,7 +5,7 @@ let contents=[
     },
         {
         "header":"Caetés",
-        "text":`Os Caetés foram um povo indígena de língua pertencente ao tronco Tupi que habitava áreas do litoral do atual Nordeste brasileiro, incluindo Pernambuco e Alagoas.<div class='br'></div>Sua presença está registrada em documentos do período colonial, especialmente nos relatos dos primeiros contatos com os portugueses.<div class='br'></div>Como outros povos indígenas do litoral, estavam relacionados a ambientes como:<div class='br'></div>    • Florestas e matas.<div class='br'></div>    • Rios e manguezais.<div class='br'></div>    • Ambientes costeiros.<div class='br'></div>    • Pesca, coleta, agricultura e caça.<div class='br'></div>Entretanto, precisamos fazer uma distinção: os documentos coloniais foram produzidos principalmente por europeus e apresentam limitações e preconceitos. Não temos um conjunto suficientemente sólido de narrativas cosmológicas Caeté preservadas para contar uma história de criação específica com a mesma segurança que temos para algumas narrativas Guarani e Munduruku.<div class='br'></div>Isso pode ser, inclusive, uma questão muito interessante para a feira: a colonização também provocou a perda, a interrupção e a dificuldade de preservação de muitas memórias e tradições indígenas.<div class='br'></div>Texto para apresentação:<div class='br'></div>"Agora vamos conhecer os Caetés, um povo indígena que habitava o litoral de Pernambuco e outras áreas do Nordeste antes da colonização portuguesa.<div class='br'></div>Os Caetés viviam em contato com diferentes ambientes naturais, como florestas, rios e regiões costeiras. A pesca, a agricultura, a caça e a coleta faziam parte das atividades de muitos povos indígenas que habitavam essas regiões.<div class='br'></div>Quando estudamos os Caetés, encontramos um desafio: existem registros históricos sobre sua presença e sobre os conflitos com os colonizadores, mas temos poucas informações preservadas sobre suas narrativas religiosas e mitológicas específicas.<div class='br'></div>Isso nos faz pensar sobre como a colonização afetou a cultura, a memória e os conhecimentos dos povos originários.<div class='br'></div>Conhecer os Caetés também é reconhecer que a história de Pernambuco começou muito antes da chegada dos portugueses."<div class='br'></div>Interação: mostrar um mapa antigo do litoral pernambucano e perguntar:<div class='br'></div>"Quem habitava essas terras antes da chegada dos portugueses?"<div class='br'></div>Outra pergunta interessante:<div class='br'></div>"Por que será que conhecemos mais relatos dos colonizadores sobre os Caetés do que histórias contadas por eles próprios?"`
+        "text":`Os Caetés foram um povo indígena de língua pertencente ao tronco Tupi que habitava áreas do litoral do atual Nordeste brasileiro, incluindo Pernambuco e Alagoas.<div class='br'></div>Sua presença está registrada em documentos do período colonial, especialmente nos relatos dos primeiros contatos com os portugueses.<div class='br'></div>Como outros povos indígenas do litoral, estavam relacionados a ambientes como:<div class='br'></div>    • Florestas e matas.<div class='br'></div>    • Rios e manguezais.<div class='br'></div>    • Ambientes costeiros.<div class='br'></div>    • Pesca, coleta, agricultura e caça.<div class='br'></div>Entretanto, precisamos fazer uma distinção: os documentos coloniais foram produzidos principalmente por europeus e apresentam limitações e preconceitos. Não temos um conjunto suficientemente sólido de narrativas cosmológicas Caeté preservadas para contar uma história de criação específica com a mesma segurança que temos para algumas narrativas Guarani e Munduruku.<div class='br'></div>Isso pode ser, inclusive, uma questão muito interessante para a feira: a colonização também provocou a perda, a interrupção e a dificuldade de preservação de muitas memórias e tradições indígenas.<div class='br'></div>`
     },
         {
         "header":"Guarani",
@@ -18,6 +18,15 @@ let contents=[
     
 ]
 
+let messages = ["test", "message 2 this is  amessage lol hahahahah"]
+
+function show_message() {
+    let rng=document.getElementById("rng")
+    rng.classList.remove("appear");
+    void box.offsetWidth;
+    rng.textContent = messages[Math.floor(Math.random() * messages.length)]
+    rng.classList.add("appear")
+}
 
 function create_text() {
     for (let item of contents) {
@@ -48,4 +57,8 @@ function create_text() {
 
 document.addEventListener("DOMContentLoaded", () => {
     create_text()
+    let box=document.getElementById("box")
+    box.addEventListener("click", () => {
+        show_message()
+    })
 })
