@@ -113,24 +113,46 @@ body {
     font-family: sans-serif;
 }
 
+.box-label {
+    font-size: 1.2rem;
+}
+
 .box {
     position: relative;
 
     width: 150px;
-    height: 120px;
-    margin-top: 100px;
+    height: 150px;
+    padding: 0;
+    margin-top: 80px;
     font: inherit;
+    border: none;
+
+    background: none;
+    background-image: url(boxbottom.png);
+    background-size: contain;
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+
+.box img {
+    position: relative;
+    width: 150px;
+    object-fit: contain;
+    object-position: bottom;
+    top: -59.4px;
+
+    z-index: -2;
 }
 
 .rng {
     position: absolute;
-    left: calc(150px / 2 - 100px / 2);
+    left: calc(150px / 2 - 60px / 2);
     z-index: -1;
 
     background: url(paper_texture.png);
     background-size: cover;
     padding: 10px;
-    width: 100px;
+    width: 60px;
     height: 30px;
 
     display: flex;
@@ -142,18 +164,18 @@ body {
     0% {
         transform: translateY(0);
         transform: translateX(0);
-        width: 100px;
+        width: 60px;
         height: 30px;
         font-size: 0;
     }
     75% {
-        width: 100px;
+        width: 60px;
         height: 30px;
-        transform: translateY(calc(-150px * 75 / 100)) translateX(0);
+        transform: translateY(calc(-200px * 75 / 100)) translateX(0);
         font-size: 0;
     }
     100% {
-        transform: translateY(-150px) translateX(-175px);
+        transform: translateY(-200px) translateX(-195px);
         width: 450px;
         height: 60px;
         font-size: inherit;
@@ -162,4 +184,10 @@ body {
 
 .rng.appear {
     animation: appear 2s ease-out forwards;
+}
+
+.divisor {
+    display: inline-block;
+    height: 1px;
+    width: 200px;
 }

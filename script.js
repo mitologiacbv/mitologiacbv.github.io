@@ -18,13 +18,13 @@ let contents=[
     
 ]
 
-let messages = ["test", "message 2 this is  amessage lol hahahahah"]
+let messages = ["Guaraci é o sol que aquece a vida, e Jaci é a lua que embala os sonhos da floresta.<br>(Cosmologia Tupi-Guarani)","A Lua chorou de saudade do Sol, e suas lágrimas viraram os rios que correm para o mar.<br>(Mito da origem do Rio Amazonas — Tradição Tupi)","Quando o céu e a terra ainda se tocavam, os antigos aprenderam a ouvir a voz das árvores e dos pássaros.<br>(Narrativa mítica dos povos do Alto Xingu)","A floresta é um ser vivo que respira; cada árvore guarda a memória dos encantados.<br>(Cosmovisão dos povos amazônicos / Sateré-Mawé)","A noite só existe porque a coruja abriu o cesto da escuridão para que a Terra pudesse descansar.<br>(Mito da criação da noite — Tradição Tupi-Guarani)","Das cinzas da fogueira sagrada nasceu o guaraná, fruto que carrega o olhar vivo de quem protege a aldeia.<br>(Mito do Guaraná — Povo Sateré-Mawé)","O arco-íris é a ponte colorida que une o céu e a terra depois que a chuva lava o mundo.<br>(Tradição oral Karajá / Povos do Araguaia)"]
 
 function show_message() {
     let rng=document.getElementById("rng")
     rng.classList.remove("appear");
     void box.offsetWidth;
-    rng.textContent = messages[Math.floor(Math.random() * messages.length)]
+    rng.innerHTML = messages[Math.floor(Math.random() * messages.length)]
     rng.classList.add("appear")
 }
 
