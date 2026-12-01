@@ -171,10 +171,10 @@ body {
         transform: translate(0, 0) scale(0.15, 0.4);
     }
     75% {
-        transform: translate(0, -150px) scale(0.15, 0.4);
+        transform: translate(0, -90px) scale(0.15, 0.4);
     }
     100% {
-        transform: translate(0, -200px) scale(1, 1);
+        transform: translate(0, -120px) scale(1, 1);
     }
 }
 
