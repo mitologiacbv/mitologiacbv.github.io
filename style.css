@@ -43,7 +43,7 @@ body {
 
 .header1 {
     margin: 0;
-    font-color: black;
+    color: black;
     font-size: 2rem;
     font-weight: 550;
     font-family: "RimbaAndalas";
@@ -160,6 +160,7 @@ body {
     justify-content: center;
 
     font-size: 0.8rem;
+    color: black;
 }
 
 @keyframes appear {
